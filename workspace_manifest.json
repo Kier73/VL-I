@@ -1,0 +1,95 @@
+{
+  "schema": "vl-i.workspace-adapter-manifest.v1",
+  "owner": "VL-I",
+  "workspace_root_relative": "..",
+  "siblings": {
+    "vl-64": {
+      "directory": "VL-64-main",
+      "repo": "https://github.com/Kier73/VL-64",
+      "pinned_rev": "e3242bc",
+      "python_paths": ["src", "."],
+      "capabilities": [
+        "64KiB byte-ground interpreter",
+        "VL64-external.pyz external architecture seed",
+        "experiments.model_fabric pretrained operators and range protocol"
+      ]
+    },
+    "e-cpu": {
+      "directory": "E-CPU-main",
+      "repo": "https://github.com/Kier73/E-CPU",
+      "pinned_rev": "32e7e84",
+      "python_paths": ["."],
+      "capabilities": [
+        "mailcpu.virtual_layer OperatorRegistry and VirtualLayerRuntime",
+        "HeadlessOS Hypervisor capability checks",
+        "TransferableExecutionClaimStore majority quorum",
+        "ComputationalObjectStore and StructuralMemoryPageBacking"
+      ]
+    },
+    "vld": {
+      "directory": "Virtual-Layer-Dynamics-main",
+      "repo": "https://github.com/Kier73/Virtual-Layer-Dynamics",
+      "pinned_rev": "afe5480",
+      "python_paths": ["src"],
+      "capabilities": [
+        "Predictive quotient and neural weight generation",
+        "Navigable checkpointable response DAG",
+        "Signal interpreter and byte lenses"
+      ]
+    },
+    "ifs": {
+      "directory": "In-Formation-Space-main",
+      "repo": "https://github.com/Kier73/In-Formation-Space",
+      "pinned_rev": "ef35cf12",
+      "python_paths": ["."],
+      "capabilities": [
+        "HFR neural-structure and Safetensors graph IR",
+        "COG-008 black-box observer learner and conformance verifier",
+        "Observer-quotient verification"
+      ]
+    },
+    "vgi": {
+      "directory": "Virtual-Ground-Interpreter-main",
+      "repo": "https://github.com/Kier73/Virtual-Ground-Interpreter",
+      "pinned_rev": "39a169b",
+      "python_paths": ["."],
+      "capabilities": [
+        "Strict quorum evidence finalization",
+        "Three-valued observation and partial inquiry",
+        "AND/OR neural topology ProofGround obligations"
+      ]
+    },
+    "navigable-compute": {
+      "directory": "Navigable-Compute-main",
+      "repo": "https://github.com/Kier73/Navigable-Compute",
+      "pinned_rev": "9df0282",
+      "python_paths": ["."],
+      "capabilities": [
+        "navigable_compute.symbolic_quotient affine pullback closure",
+        "Binary affine quotient compilation and proof certificates"
+      ]
+    },
+    "vl-k": {
+      "directory": "VL-K-main",
+      "repo": "https://github.com/Kier73/VL-K",
+      "pinned_rev": "283c8cb",
+      "python_paths": ["python"],
+      "capabilities": [
+        "Hardware-agnostic execution and structural-memory kernel",
+        "Kernel Intention/Realization ABI (admit, observe, advance, commit_fenced)",
+        "C0.8 realization dispatcher and epoch-fenced authority"
+      ]
+    },
+    "the-virtual-layer": {
+      "directory": "The Virtual Layer",
+      "repo": "https://github.com/Kier73/The-Virtual-Layer",
+      "pinned_rev": "77f1236",
+      "python_paths": ["python"],
+      "capabilities": [
+        "Canonical zero-float boundary (vl.canonical)",
+        "Portable state capsules (vl.key-state-capsule.v1)",
+        "VLRouter / VLDaemon / MCP post-bootstrap control plane"
+      ]
+    }
+  }
+}
