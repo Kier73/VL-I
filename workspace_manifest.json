@@ -7,7 +7,9 @@
       "directory": "VL-64-main",
       "repo": "https://github.com/Kier73/VL-64",
       "pinned_rev": "e3242bc",
-      "python_paths": ["src", "."],
+      "package_namespace": "vld64",
+      "python_paths": ["."],
+      "isolated_package_dir": "src/vld",
       "capabilities": [
         "64KiB byte-ground interpreter",
         "VL64-external.pyz external architecture seed",
@@ -30,6 +32,7 @@
       "directory": "Virtual-Layer-Dynamics-main",
       "repo": "https://github.com/Kier73/Virtual-Layer-Dynamics",
       "pinned_rev": "afe5480",
+      "package_namespace": "vld",
       "python_paths": ["src"],
       "capabilities": [
         "Predictive quotient and neural weight generation",
