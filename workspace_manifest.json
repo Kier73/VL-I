@@ -6,7 +6,7 @@
     "vl-64": {
       "directory": "VL-64-main",
       "repo": "https://github.com/Kier73/VL-64",
-      "pinned_rev": "e3242bc",
+      "pinned_rev": "9c2f94b",
       "package_namespace": "vld64",
       "python_paths": ["."],
       "isolated_package_dir": "src/vld",
@@ -19,7 +19,7 @@
     "e-cpu": {
       "directory": "E-CPU-main",
       "repo": "https://github.com/Kier73/E-CPU",
-      "pinned_rev": "32e7e84",
+      "pinned_rev": "f01dcd0",
       "python_paths": ["."],
       "capabilities": [
         "mailcpu.virtual_layer OperatorRegistry and VirtualLayerRuntime",
@@ -31,7 +31,7 @@
     "vld": {
       "directory": "Virtual-Layer-Dynamics-main",
       "repo": "https://github.com/Kier73/Virtual-Layer-Dynamics",
-      "pinned_rev": "afe5480",
+      "pinned_rev": "3f65924",
       "package_namespace": "vld",
       "python_paths": ["src"],
       "capabilities": [
@@ -43,7 +43,7 @@
     "ifs": {
       "directory": "In-Formation-Space-main",
       "repo": "https://github.com/Kier73/In-Formation-Space",
-      "pinned_rev": "ef35cf12",
+      "pinned_rev": "17c73019",
       "python_paths": ["."],
       "capabilities": [
         "HFR neural-structure and Safetensors graph IR",
@@ -54,7 +54,7 @@
     "vgi": {
       "directory": "Virtual-Ground-Interpreter-main",
       "repo": "https://github.com/Kier73/Virtual-Ground-Interpreter",
-      "pinned_rev": "39a169b",
+      "pinned_rev": "8570ab9",
       "python_paths": ["."],
       "capabilities": [
         "Strict quorum evidence finalization",
@@ -65,7 +65,7 @@
     "navigable-compute": {
       "directory": "Navigable-Compute-main",
       "repo": "https://github.com/Kier73/Navigable-Compute",
-      "pinned_rev": "9df0282",
+      "pinned_rev": "f217cf7",
       "python_paths": ["."],
       "capabilities": [
         "navigable_compute.symbolic_quotient affine pullback closure",
@@ -75,7 +75,7 @@
     "vl-k": {
       "directory": "VL-K-main",
       "repo": "https://github.com/Kier73/VL-K",
-      "pinned_rev": "283c8cb",
+      "pinned_rev": "b9d3e63",
       "python_paths": ["python"],
       "capabilities": [
         "Hardware-agnostic execution and structural-memory kernel",
@@ -86,7 +86,7 @@
     "the-virtual-layer": {
       "directory": "The Virtual Layer",
       "repo": "https://github.com/Kier73/The-Virtual-Layer",
-      "pinned_rev": "77f1236",
+      "pinned_rev": "4735f09",
       "python_paths": ["python"],
       "capabilities": [
         "Canonical zero-float boundary (vl.canonical)",
