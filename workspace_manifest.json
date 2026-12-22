@@ -21,7 +21,7 @@
     "e-cpu": {
       "directory": "E-CPU-main",
       "repo": "https://github.com/Kier73/E-CPU",
-      "pinned_rev": "af137ed3",
+      "pinned_rev": "3542183c",
       "python_paths": [
         "."
       ],
