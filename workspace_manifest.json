@@ -21,7 +21,7 @@
     "e-cpu": {
       "directory": "E-CPU-main",
       "repo": "https://github.com/Kier73/E-CPU",
-      "pinned_rev": "faedbca7",
+      "pinned_rev": "24dde7ca",
       "python_paths": [
         "."
       ],
@@ -100,7 +100,7 @@
     "the-virtual-layer": {
       "directory": "The Virtual Layer",
       "repo": "https://github.com/Kier73/The-Virtual-Layer",
-      "pinned_rev": "9524fe4e",
+      "pinned_rev": "7c118aee",
       "python_paths": [
         "python"
       ],
