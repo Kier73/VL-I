@@ -100,7 +100,7 @@
     "the-virtual-layer": {
       "directory": "The Virtual Layer",
       "repo": "https://github.com/Kier73/The-Virtual-Layer",
-      "pinned_rev": "5296a813",
+      "pinned_rev": "67ef32ce",
       "python_paths": [
         "python"
       ],
