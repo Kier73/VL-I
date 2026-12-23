@@ -75,7 +75,7 @@
     "navigable-compute": {
       "directory": "Navigable-Compute-main",
       "repo": "https://github.com/Kier73/Navigable-Compute",
-      "pinned_rev": "f217cf73",
+      "pinned_rev": "7c68125c",
       "python_paths": [
         "."
       ],
@@ -100,7 +100,7 @@
     "the-virtual-layer": {
       "directory": "The Virtual Layer",
       "repo": "https://github.com/Kier73/The-Virtual-Layer",
-      "pinned_rev": "fcabc410",
+      "pinned_rev": "90be101b",
       "python_paths": [
         "python"
       ],
