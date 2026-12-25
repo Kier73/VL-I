@@ -73,3 +73,14 @@ def test_vli_prompt_encoded_rup_drat_and_adversarial_rejections() -> None:
     # Empty CNF tautological candidate returns True
     assert v.verify_rup_step([], [2, -2]) is True
     assert v.verify_rup_step([], [2]) is False
+
+    # Multi-clause single-line DIMACS CNF + multi-step proof line MUST parse all clauses
+    compact = "p cnf 2 4\n1 2 0 -1 2 0 1 -2 0 -1 -2 0\nPROOF:\na 2 0 a 0\n"
+    res_c = parse_and_verify_prompt_rup(compact, allow_rat=False)
+    assert res_c.clause_count == 4
+    assert res_c.proof_steps == 2
+    assert res_c.verified is True
+
+    # Invalid deletion literal MUST fail closed
+    with pytest.raises(ValueError):
+        v.verify_drat([[1]], [("d", [0])])

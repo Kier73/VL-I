@@ -188,6 +188,8 @@ class UniversalBinaryAttentionQ16Verifier:
         ]
         for idx, (op, cl) in enumerate(steps):
             if op == "d":
+                for lit in cl:
+                    _lit_to_idx(lit, self.max_vars)
                 key = frozenset(cl)
                 for i, (k, _) in enumerate(active):
                     if k == key:
@@ -240,25 +242,38 @@ def parse_and_verify_prompt_rup(
             continue
         toks = line.split()
         if section == "proof":
-            op = toks[0] if toks[0] in ("a", "d") else "a"
-            lit_toks = toks[1:] if toks[0] in ("a", "d") else toks
-            lits: list[int] = []
-            for tok in lit_toks:
-                val = int(tok)
-                if val == 0:
+            idx_tok = 0
+            while idx_tok < len(toks):
+                if toks[idx_tok] in ("a", "d"):
+                    op = toks[idx_tok]
+                    idx_tok += 1
+                else:
+                    op = "a"
+                lits: list[int] = []
+                saw_zero = False
+                while idx_tok < len(toks):
+                    val = int(toks[idx_tok])
+                    idx_tok += 1
+                    if val == 0:
+                        saw_zero = True
+                        break
+                    max_var = max(max_var, abs(val))
+                    lits.append(val)
+                steps.append((op, lits))
+                if not saw_zero:
                     break
-                max_var = max(max_var, abs(val))
-                lits.append(val)
-            steps.append((op, lits))
         else:
             lits = []
             for tok in toks:
                 val = int(tok)
                 if val == 0:
-                    break
-                max_var = max(max_var, abs(val))
-                lits.append(val)
-            cnf.append(lits)
+                    cnf.append(lits)
+                    lits = []
+                else:
+                    max_var = max(max_var, abs(val))
+                    lits.append(val)
+            if lits:
+                cnf.append(lits)
 
     n_vars = max(n_vars_hdr, max_var, 1)
     verifier = UniversalBinaryAttentionQ16Verifier(max_vars=n_vars)
