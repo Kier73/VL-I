@@ -49,7 +49,7 @@
     "ifs": {
       "directory": "In-Formation-Space-main",
       "repo": "https://github.com/Kier73/In-Formation-Space",
-      "pinned_rev": "ea4347bf",
+      "pinned_rev": "710366b1",
       "python_paths": [
         "."
       ],
@@ -100,7 +100,7 @@
     "the-virtual-layer": {
       "directory": "The Virtual Layer",
       "repo": "https://github.com/Kier73/The-Virtual-Layer",
-      "pinned_rev": "94a32a16",
+      "pinned_rev": "2e890c9b",
       "python_paths": [
         "python"
       ],
