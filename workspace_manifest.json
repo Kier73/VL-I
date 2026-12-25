@@ -49,7 +49,7 @@
     "ifs": {
       "directory": "In-Formation-Space-main",
       "repo": "https://github.com/Kier73/In-Formation-Space",
-      "pinned_rev": "710366b1",
+      "pinned_rev": "9a092d6e",
       "python_paths": [
         "."
       ],
