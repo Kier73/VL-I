@@ -14,7 +14,6 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from dataclasses import dataclass
-from typing import Any
 
 Q16_ONE: int = 65536
 
@@ -29,7 +28,7 @@ def _lit_to_idx(lit: int, max_vars: int) -> int:
 
 
 def _relu(z: int) -> int:
-    return z if z > 0 else 0
+    return max(0, z)
 
 
 def _heaviside(z: int) -> int:
@@ -226,7 +225,7 @@ def parse_and_verify_prompt_rup(
 
     for raw in prompt.splitlines():
         line = raw.strip()
-        if not line or line.startswith("c ") or line == "c" or line.startswith("#"):
+        if not line or line.startswith(("c ", "#")) or line == "c":
             continue
         up = line.upper()
         if up in ("CNF:", "FORMULA:"):
