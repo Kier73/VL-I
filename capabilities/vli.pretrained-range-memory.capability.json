@@ -1,0 +1,204 @@
+{
+  "compatibility": {
+    "envelope_schema": "vl.capability-envelope.v1",
+    "platforms": [
+      "linux"
+    ],
+    "protocol_version": "vl.capability-envelope.v1",
+    "python": ">=3.11,<3.14",
+    "python_min": "3.11",
+    "zero_float_wire": true
+  },
+  "dependencies": [
+    {
+      "identity": "filevisor.range-bus-session",
+      "optional": false,
+      "version_constraint": ">=1.0.0,<2.0.0"
+    },
+    {
+      "identity": "vld.model-manifest.selective-acquire",
+      "optional": false,
+      "version_constraint": ">=1.0.0,<2.0.0"
+    }
+  ],
+  "executable_artifacts": [
+    {
+      "entrypoint": "vli.pretrained_range_memory:QualifiedPretrainedRangeMemory",
+      "id": "pretrained-range-memory",
+      "kind": "python_callable",
+      "name": "pretrained-range-memory",
+      "path": "src/vli/pretrained_range_memory.py",
+      "pythonpath": [
+        "src"
+      ],
+      "sha256": "fde28b7ee45957b65633da2a638ffbc1dc53215d5855d672b7e56af45d168367",
+      "size_bytes": 15573
+    }
+  ],
+  "identity": "vli.pretrained-range-memory",
+  "input_contract": {
+    "additional_properties": false,
+    "field_types": {
+      "model_id": "str",
+      "range_end": "int",
+      "range_start": "int",
+      "revision": "str"
+    },
+    "media_type": "application/json",
+    "properties": {
+      "model_id": {
+        "type": "string"
+      },
+      "range_end": {
+        "type": "integer"
+      },
+      "range_start": {
+        "type": "integer"
+      },
+      "revision": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "model_id",
+      "revision",
+      "range_start",
+      "range_end"
+    ],
+    "required_fields": [
+      "model_id",
+      "revision",
+      "range_start",
+      "range_end"
+    ],
+    "required_invariants": [
+      "source-pinned",
+      "bounded",
+      "content_addressed"
+    ],
+    "schema": "vld.model-range.request.v1",
+    "type": "object"
+  },
+  "intention": {
+    "domain": "pretrained-range-memory",
+    "goal": "Maintain source-pinned pretrained range memory with exact byte and revision receipts.",
+    "operations": [
+      "pin-model-revision",
+      "retain-qualified-range",
+      "verify-range-digest"
+    ],
+    "tags": [
+      "peer-export",
+      "strict-envelope",
+      "range-addressable"
+    ]
+  },
+  "invariants": [
+    "source-pinned",
+    "bounded",
+    "deterministic",
+    "fail_closed",
+    "zero_float",
+    "content_addressed"
+  ],
+  "output_contract": {
+    "additional_properties": false,
+    "field_types": {
+      "bytes_read": "int",
+      "etag": "str",
+      "range_digest": "str",
+      "source_digest": "str"
+    },
+    "guaranteed_invariants": [
+      "deterministic",
+      "fail_closed",
+      "zero_float",
+      "content_addressed"
+    ],
+    "media_type": "application/json",
+    "properties": {
+      "bytes_read": {
+        "type": "integer"
+      },
+      "etag": {
+        "type": "string"
+      },
+      "range_digest": {
+        "type": "string"
+      },
+      "source_digest": {
+        "type": "string"
+      }
+    },
+    "provided_fields": [
+      "source_digest",
+      "range_digest",
+      "bytes_read",
+      "etag"
+    ],
+    "required": [
+      "source_digest",
+      "range_digest",
+      "bytes_read",
+      "etag"
+    ],
+    "schema": "vld.model-range.receipt.v1",
+    "type": "object"
+  },
+  "provenance": {
+    "author": "Kier73",
+    "created_at": "2026-12-30T03:36:17.664Z",
+    "created_by": "Kier73 capability mesh",
+    "digest_algorithm": "sha256",
+    "envelope_sha256": "17dcc151a5fd790fe46c6e3a0fd4f76a279facb23638050878545f2ea7f83cd2",
+    "lineage_kind": "atomic_peer",
+    "parent_capabilities": [],
+    "producer": "Kier73/VL-I",
+    "supersedes": null
+  },
+  "resource_requirements": {
+    "deterministic": true,
+    "external_packages": [
+      "numpy"
+    ],
+    "max_bytes_transferred": 8388608,
+    "max_memory_bytes": 134217728,
+    "max_memory_mb": 128,
+    "max_time_ms": 60000,
+    "max_wall_seconds": 60,
+    "network_required": true,
+    "requires_gpu": false,
+    "requires_native_rust": false
+  },
+  "schema": "vl.capability-envelope.v1",
+  "source_repository": "Kier73/VL-I",
+  "source_revision": "3dcf90b74747a035ec619b872448bc0357faeaea",
+  "verification_evidence": {
+    "checks_passed": 1,
+    "evidence_digest": "7d3b66f5620ad1037a5689e7d55c64cc73608108d6613411d751734d3ac82634",
+    "evidence_record": {
+      "artifact_path": "src/vli/pretrained_range_memory.py",
+      "artifact_sha256": "fde28b7ee45957b65633da2a638ffbc1dc53215d5855d672b7e56af45d168367",
+      "job_id": 160469529330,
+      "repository": "Kier73/VL-I",
+      "source_revision": "3dcf90b74747a035ec619b872448bc0357faeaea",
+      "test_suite": "tests/test_pretrained_range_memory.py",
+      "test_suite_sha256": "733e3d029a5f2e5f6463a4ba5ddbfe1fac8be7c49b071cf31015f55712f3d087",
+      "workflow_conclusion": "success",
+      "workflow_log_sha256": "ca7f71807d4780192f32fd1083f2e9c7f2be12dd7c43b7888c62f9ec6988e654",
+      "workflow_run_id": 51902667709
+    },
+    "evidence_sha256": "7d3b66f5620ad1037a5689e7d55c64cc73608108d6613411d751734d3ac82634",
+    "failed_count": 0,
+    "passed": true,
+    "status": "VERIFIED",
+    "test_vectors": [
+      "tests/test_pretrained_range_memory.py",
+      "run:51902667709:success"
+    ],
+    "verifier": "GitHub Actions",
+    "workflow_run_id": 51902667709,
+    "workflow_url": "https://github.com/Kier73/VL-I/actions/runs/51902667709"
+  },
+  "version": "1.0.0"
+}
