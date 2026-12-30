@@ -79,20 +79,7 @@
     "schema": "vld.model-range.request.v1",
     "type": "object"
   },
-  "intention": {
-    "domain": "pretrained-range-memory",
-    "goal": "Maintain source-pinned pretrained range memory with exact byte and revision receipts.",
-    "operations": [
-      "pin-model-revision",
-      "retain-qualified-range",
-      "verify-range-digest"
-    ],
-    "tags": [
-      "peer-export",
-      "strict-envelope",
-      "range-addressable"
-    ]
-  },
+  "intention": "Maintain source-pinned pretrained range memory with exact byte and revision receipts. Domain: pretrained-range-memory. Operations: pin-model-revision, retain-qualified-range, verify-range-digest. Tags: peer-export, strict-envelope, range-addressable.",
   "invariants": [
     "source-pinned",
     "bounded",
@@ -150,7 +137,7 @@
     "created_at": "2026-12-30T03:36:17.664Z",
     "created_by": "Kier73 capability mesh",
     "digest_algorithm": "sha256",
-    "envelope_sha256": "17dcc151a5fd790fe46c6e3a0fd4f76a279facb23638050878545f2ea7f83cd2",
+    "envelope_sha256": "d59d8d51200fc744e0cc76839849cb674fc7d5123acda7711c3b715eaed32b62",
     "lineage_kind": "atomic_peer",
     "parent_capabilities": [],
     "producer": "Kier73/VL-I",
