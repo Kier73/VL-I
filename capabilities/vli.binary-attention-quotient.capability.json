@@ -1,0 +1,186 @@
+{
+  "compatibility": {
+    "envelope_schema": "vl.capability-envelope.v1",
+    "platforms": [
+      "linux"
+    ],
+    "protocol_version": "vl.capability-envelope.v1",
+    "python": ">=3.11,<3.14",
+    "python_min": "3.11",
+    "zero_float_wire": false
+  },
+  "dependencies": [
+    {
+      "identity": "filevisor.range-bus-session",
+      "optional": false,
+      "version_constraint": ">=1.0.0,<2.0.0"
+    },
+    {
+      "identity": "vld.model-manifest.selective-acquire",
+      "optional": false,
+      "version_constraint": ">=1.0.0,<2.0.0"
+    }
+  ],
+  "executable_artifacts": [
+    {
+      "entrypoint": "vli.binary_attention_quotient:admit_binary_attention_quotient",
+      "id": "binary-attention-quotient",
+      "kind": "python_callable",
+      "name": "binary-attention-quotient",
+      "path": "src/vli/binary_attention_quotient.py",
+      "pythonpath": [
+        "src"
+      ],
+      "sha256": "81e53d49fc5d0d7e01889d4c277f7f26f4ffb46e74d2a8bc82ed9e7a07bab0ad",
+      "size_bytes": 5444
+    }
+  ],
+  "identity": "vli.binary-attention-quotient",
+  "input_contract": {
+    "additional_properties": false,
+    "field_types": {
+      "attention_pairs": "list",
+      "head_index": "int",
+      "query_digest": "str"
+    },
+    "media_type": "application/json",
+    "properties": {
+      "attention_pairs": {
+        "type": "array"
+      },
+      "head_index": {
+        "type": "integer"
+      },
+      "query_digest": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "head_index",
+      "query_digest",
+      "attention_pairs"
+    ],
+    "required_fields": [
+      "head_index",
+      "query_digest",
+      "attention_pairs"
+    ],
+    "required_invariants": [
+      "bounded",
+      "deterministic"
+    ],
+    "schema": "vli.binary-attention.request.v1",
+    "type": "object"
+  },
+  "intention": {
+    "domain": "binary-attention",
+    "goal": "Construct a bounded binary-attention quotient and retain exact reconstruction identity.",
+    "operations": [
+      "admit-binary-quotient",
+      "compute-head-quotient",
+      "seal-reconstruction"
+    ],
+    "tags": [
+      "peer-export",
+      "strict-envelope",
+      "range-addressable"
+    ]
+  },
+  "invariants": [
+    "deterministic",
+    "bounded",
+    "content_addressed"
+  ],
+  "output_contract": {
+    "additional_properties": false,
+    "field_types": {
+      "quotient_digest": "str",
+      "reconstruction_digest": "str",
+      "selected_head": "int"
+    },
+    "guaranteed_invariants": [
+      "deterministic",
+      "content_addressed"
+    ],
+    "media_type": "application/json",
+    "properties": {
+      "quotient_digest": {
+        "type": "string"
+      },
+      "reconstruction_digest": {
+        "type": "string"
+      },
+      "selected_head": {
+        "type": "integer"
+      }
+    },
+    "provided_fields": [
+      "quotient_digest",
+      "selected_head",
+      "reconstruction_digest"
+    ],
+    "required": [
+      "quotient_digest",
+      "selected_head",
+      "reconstruction_digest"
+    ],
+    "schema": "vli.binary-attention.quotient.v1",
+    "type": "object"
+  },
+  "provenance": {
+    "author": "Kier73",
+    "created_at": "2026-12-30T03:36:17.664Z",
+    "created_by": "Kier73 capability mesh",
+    "digest_algorithm": "sha256",
+    "envelope_sha256": "2940a499083322d6b5ac619fc5b8bef966ea9edaa7d448348b665df991437703",
+    "lineage_kind": "atomic_peer",
+    "parent_capabilities": [],
+    "producer": "Kier73/VL-I",
+    "supersedes": null
+  },
+  "resource_requirements": {
+    "deterministic": true,
+    "external_packages": [
+      "numpy"
+    ],
+    "max_bytes_transferred": 8388608,
+    "max_memory_bytes": 134217728,
+    "max_memory_mb": 128,
+    "max_time_ms": 60000,
+    "max_wall_seconds": 60,
+    "network_required": false,
+    "requires_gpu": false,
+    "requires_native_rust": false
+  },
+  "schema": "vl.capability-envelope.v1",
+  "source_repository": "Kier73/VL-I",
+  "source_revision": "3dcf90b74747a035ec619b872448bc0357faeaea",
+  "verification_evidence": {
+    "checks_passed": 1,
+    "evidence_digest": "f525f0acbc8512f6cff623511d8fa672bc175cb96bac691f3ce290c3f96639bb",
+    "evidence_record": {
+      "artifact_path": "src/vli/binary_attention_quotient.py",
+      "artifact_sha256": "81e53d49fc5d0d7e01889d4c277f7f26f4ffb46e74d2a8bc82ed9e7a07bab0ad",
+      "job_id": 160469529330,
+      "repository": "Kier73/VL-I",
+      "source_revision": "3dcf90b74747a035ec619b872448bc0357faeaea",
+      "test_suite": "tests/test_binary_attention_quotient.py",
+      "test_suite_sha256": "96447b7a1b049260b7fc64fa22c277ac7d78185efac320dd848054f9d61beed7",
+      "workflow_conclusion": "success",
+      "workflow_log_sha256": "ca7f71807d4780192f32fd1083f2e9c7f2be12dd7c43b7888c62f9ec6988e654",
+      "workflow_run_id": 51902667709
+    },
+    "evidence_sha256": "f525f0acbc8512f6cff623511d8fa672bc175cb96bac691f3ce290c3f96639bb",
+    "failed_count": 0,
+    "passed": true,
+    "status": "VERIFIED",
+    "test_vectors": [
+      "tests/test_binary_attention_quotient.py",
+      "run:51902667709:success"
+    ],
+    "verifier": "GitHub Actions",
+    "workflow_run_id": 51902667709,
+    "workflow_url": "https://github.com/Kier73/VL-I/actions/runs/51902667709"
+  },
+  "version": "1.0.0"
+}
